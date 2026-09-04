@@ -44,7 +44,7 @@ We may update this Privacy Policy periodically to reflect changes in our practic
 
 If you have any questions or concerns about this Privacy Policy or our practices, please contact us:
 
-- **Email:** [tdltesch@gmail.com](mailto:tdltesch@gmail.com
+- **Email:** [tdltesch@gmail.com]
 
 Ramazing Browser is committed to maintaining a safe, private, and secure browsing experience for all users. Thank you for trusting us.
 
