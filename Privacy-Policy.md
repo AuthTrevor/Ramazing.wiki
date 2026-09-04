@@ -1,4 +1,5 @@
 # Ramazing Privacy Policy
+What much is there to get? Privacy and interruptions are bad. Buuut you came to the right place!
 
 # Privacy Policy
 
